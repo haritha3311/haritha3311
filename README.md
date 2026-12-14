@@ -36,7 +36,7 @@ Passionate about technology, innovation, and learning new things. Always curious
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- ====================== 3. EDUCATION ====================== -->
+
 
 <img width="100%" src="./assets/h-education.svg" alt="Education" />
 
