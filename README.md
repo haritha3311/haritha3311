@@ -1,6 +1,6 @@
 <!--
   Palette:  Midnight Navy #060E1C / #0A1A2F  |  Teal #14B8A6 / #0F766E / #2DD4BF  |  Beige #F5EBDD / #D9C9A8
-  All banners, cards and headings live in ./assets (SVG). Upload the whole assets folder with this file.
+  Banners, headings and cards are SVG files in ./assets  (upload the whole assets folder together with this file).
 -->
 
 <!-- ====================== 1. WELCOME ====================== -->
@@ -16,63 +16,33 @@
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Coimbatore-Tamil%20Nadu%2C%20India-0F766E?style=for-the-badge&logo=googlemaps&logoColor=F5EBDD&labelColor=0A1A2F" alt="Location" />
-<img src="https://img.shields.io/badge/B.E.%20EEE-2024%E2%80%932028-14B8A6?style=for-the-badge&logo=academia&logoColor=F5EBDD&labelColor=0A1A2F" alt="B.E. EEE 2024-2028" />
+<img src="https://img.shields.io/badge/B.E.%20EEE-2024%E2%80%932028-14B8A6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y1RUJERCIgZD0iTTEyIDNMMSA5bDExIDYgOS00LjkxVjE3aDJWOU01IDEzLjE4djRMMTIgMjFsNy0zLjgydi00TDEyIDE3bC02Ljk5LTMuODJ6Ii8%2BPC9zdmc%2B&labelColor=0A1A2F" alt="B.E. EEE 2024-2028" />
 
 </div>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
 
 <!-- ====================== 2. ABOUT ME ====================== -->
 
-<img width="100%" src="./assets/h-about.svg" alt="About Me" />
+<img width="100%" src="./assets/about.svg" alt="About Me: EEE Student | Tech Enthusiast" />
 
-<div align="center">
+<!-- ====================== 3. EDUCATION ====================== -->
 
-**EEE Student | Tech Enthusiast** ⚡
-
-Passionate about technology, innovation, and learning new things. Always curious, always growing! 🚀
-
-</div>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
-
-
-
-<img width="100%" src="./assets/h-education.svg" alt="Education" />
-
-<img width="100%" src="./assets/education.svg" alt="KIT – Kalaignarkarunanidhi Institute of Technology | B.E. Electrical and Electronics Engineering | 2024–2028" />
-
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="./assets/education.svg" alt="Education: KIT – Kalaignarkarunanidhi Institute of Technology, B.E. Electrical and Electronics Engineering, 2024–2028" />
 
 <!-- ====================== 4. TECHNICAL SKILLS ====================== -->
 
-<img width="100%" src="./assets/h-skills.svg" alt="Technical Skills" />
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Java-0F766E?style=for-the-badge&logo=openjdk&logoColor=F5EBDD&labelColor=0A1A2F" alt="Java" />
-<img src="https://img.shields.io/badge/Python-14B8A6?style=for-the-badge&logo=python&logoColor=F5EBDD&labelColor=0A1A2F" alt="Python" />
-<img src="https://img.shields.io/badge/Salesforce-0F766E?style=for-the-badge&logo=salesforce&logoColor=F5EBDD&labelColor=0A1A2F" alt="Salesforce" />
-<img src="https://img.shields.io/badge/Arduino-14B8A6?style=for-the-badge&logo=arduino&logoColor=F5EBDD&labelColor=0A1A2F" alt="Arduino" />
-<img src="https://img.shields.io/badge/Raspberry%20Pi-0F766E?style=for-the-badge&logo=raspberrypi&logoColor=F5EBDD&labelColor=0A1A2F" alt="Raspberry Pi" />
-
-</div>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
+<img width="100%" src="./assets/skills.svg" alt="Technical Skills: Java, Python, Salesforce, Arduino, Raspberry Pi" />
 
 <!-- ====================== 5. FEATURED PROJECTS ====================== -->
 
 <img width="100%" src="./assets/h-projects.svg" alt="Featured Projects" />
 
-<!-- Replace each YOUR_REPOSITORY_LINK_x with the real repository URL -->
+<!-- Replace each YOUR_REPOSITORY_LINK_x with the real repository URL (for example https://github.com/haritha3311/your-repo) -->
 
 <a href="YOUR_REPOSITORY_LINK_1"><img width="100%" src="./assets/project-1.svg" alt="AI-Powered Industrial IoT for Predictive Motor Health Monitoring" /></a>
 
 <a href="YOUR_REPOSITORY_LINK_2"><img width="100%" src="./assets/project-2.svg" alt="Smart Industrial Energy and Water Monitoring System" /></a>
 
 <a href="YOUR_REPOSITORY_LINK_3"><img width="100%" src="./assets/project-3.svg" alt="TalentBridge – Internal Talent Discovery Platform" /></a>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
 
 <!-- ====================== 6. GITHUB STATISTICS ====================== -->
 
@@ -93,21 +63,13 @@ Passionate about technology, innovation, and learning new things. Always curious
 
 <br/><br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/haritha3311/haritha3311/output/github-snake.svg" alt="Contribution Activity" />
-
-<sub>Live data from my GitHub account. The widgets fill in automatically as I commit.</sub>
+<img width="100%" src="https://raw.githubusercontent.com/haritha3311/haritha3311/output/github-snake.svg" alt="Contribution Snake" />
 
 </div>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
-
 <!-- ====================== 7. CERTIFICATIONS ====================== -->
 
-<img width="100%" src="./assets/h-certs.svg" alt="Certifications" />
-
 <img width="100%" src="./assets/certifications.svg" alt="Certifications: Java Programming Fundamentals (Infosys), Programming Fundamentals using Python (Infosys), C Essentials (Cisco)" />
-
-<img width="100%" src="./assets/divider.svg" alt="" />
 
 <!-- ====================== 8. CONNECT WITH ME ====================== -->
 
